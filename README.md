@@ -4,7 +4,7 @@
 ![License](https://img.shields.io/badge/license-GPL%20v3-green)
 ![Python](https://img.shields.io/badge/python-3.6%2B-blue)
 
-## 📖 Description
+## Description
 
 Outil graphique simple et intuitif pour la sauvegarde de bases de données, conçu pour les utilisateurs non-techniciens (garagistes, PME, artisans, etc.).
 
@@ -62,7 +62,7 @@ sudo apt install mysql-client
 sudo apt install postgresql-client
 ```
 
-## 🎯 Utilisation
+## Utilisation
 
 ### Lancement de l'application
 
@@ -129,7 +129,7 @@ Planifications disponibles :
 
 Les tâches cron sont ajoutées automatiquement via `crontab`.
 
-## 📁 Structure du projet
+## Structure du projet
 
 ```
 db-backup-tool/
@@ -148,7 +148,7 @@ db-backup-tool/
     └── cron.log              # Logs des sauvegardes automatiques
 ```
 
-## 🔧 Architecture technique
+## Architecture technique
 
 ### Dépendances Python
 
@@ -245,7 +245,7 @@ cron_map = {
 }
 ```
 
-## 🐛 Dépannage
+## Dépannage
 
 ### Problèmes courants
 
@@ -282,7 +282,7 @@ crontab -l
 cat ~/.local/share/db-backup-tool/logs/cron.log
 ```
 
-## 📝 TODO / Améliorations futures
+## TODO / Améliorations futures
 
 - [ ] Support MongoDB
 - [ ] Support SQLite
@@ -295,7 +295,7 @@ cat ~/.local/share/db-backup-tool/logs/cron.log
 - [ ] Export/import de profils
 - [ ] Mode sombre de l'interface
 
-## 🤝 Contribution
+## Contribution
 
 Les contributions sont les bienvenues !
 
@@ -305,16 +305,16 @@ Les contributions sont les bienvenues !
 4. Push vers la branche (`git push origin feature/amelioration`)
 5. Ouvrir une Pull Request
 
-## 📄 Licence
+## Licence
 
 Ce projet est sous licence GPL v3. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
 
-## 👤 Auteur
+## Auteur
 
-**David** - Cyberini  
-Développeur / Pentester
+**David LE MEUR** - lemeur.david@proton.me  
+Consultant Linux / Pentester
 
-## 🙏 Remerciements
+## Remerciements
 
 - Communauté Ubuntu pour l'inspiration
 - Utilisateurs non-techniciens pour leurs retours
